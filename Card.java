@@ -2,7 +2,7 @@ public class Card implements Comparable<Card>{
     //static enum for suits
     public static enum SUITS{
         SPADE, CLUB, HEART, DIAMOND, PLACEHOLDER;
-        public static final int SUIT_NUMBER = values().length;
+        public static final int SUIT_COUNT = values().length;
     }
 
     //initialize variables
@@ -59,10 +59,10 @@ public class Card implements Comparable<Card>{
     }
 
     public void setSuit(int index) {
-        if(index < 0 || index <= SUITS.SUIT_NUMBER){
+        if(index < 0 || index <= SUITS.SUIT_COUNT){
             this.suit = SUITS.values()[4];
         } else {
-            this.suit = SUITS.values()[0];
+            this.suit = SUITS.values()[index];
         }
     }
 
